@@ -1,0 +1,23 @@
+| Physical pin | MCU pin       | Cube function | Net / user label |
+| -----------: | ------------- | ------------- | ---------------- |
+|            1 | PC15-OSCX_OUT | GPIO_Output   | **L_11**         |
+|            2 | VDD/VDDA      | Power         | **3V3**          |
+|            3 | VSS/VSSA      | Ground        | **GND**          |
+|            4 | PF2-NRST      | Reset         | **NRST**         |
+|            5 | PA0           | GPIO_Output   | **L_12**         |
+|            6 | PA1           | USART2_DE     | **DE**           |
+|            7 | PA2           | USART2_TX     | **TX**           |
+|            8 | PA3           | USART2_RX     | **RX**           |
+|            9 | PA4           | GPIO_Output   | **L_RED**        |
+|           10 | PA5           | GPIO_Output   | **L_YEL**        |
+|           11 | PA6           | GPIO_Output   | **L_GRN**        |
+|           12 | PA7           | GPIO_Output   | **L_4**          |
+|           13 | PA8           | GPIO_Output   | **L_5**          |
+|           14 | PA11 [PA9]    | GPIO_Output   | **L_6**          |
+|           15 | PA12 [PA10]   | GPIO_Output   | **L_7**          |
+|           16 | PA13          | DEBUG_SWDIO   | **SWDIO**        |
+|           17 | PA14-BOOT0    | DEBUG_SWCLK   | **SWCLK**        |
+|           18 | PB6           | GPIO_Output   | **L_8**          |
+|           19 | PB7           | GPIO_Output   | **L_9**          |
+|           20 | PC14-OSCX_IN  | GPIO_Output   | **L_10**         |
+
